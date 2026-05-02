@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1" />
+    <title>Shopify</title>
+    <meta name="description" content="Track your store's performance with detailed analytics on sales, orders, and customer behavior." />
+    <link rel="icon" type="image/webp" href="/favicon.webp" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <meta name="apple-mobile-web-app-title" content="Shopify" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Funnel+Display:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Architects+Daughter&family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Fira+Code:wght@300..700&family=Geist+Mono:wght@100..900&family=Geist:wght@100..900&family=IBM+Plex+Mono:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;1,100;1,200;1,300;1,400;1,500;1,600;1,700&family=IBM+Plex+Sans:ital,wght@0,100..700;1,100..700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Lora:ital,wght@0,400..700;1,400..700&family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Outfit:wght@100..900&family=Oxanium:wght@200..800&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto+Mono:ital,wght@0,100..700;1,100..700&family=Roboto:ital,wght@0,100..900;1,100..900&family=Source+Code+Pro:ital,wght@0,200..900;1,200..900&family=Source+Serif+4:ital,opsz,wght@0,8..60,200..900;1,8..60,200..900&family=Space+Grotesk:wght@300..700&family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+    <script>
+      (function() {
+        try {
+          var theme = localStorage.getItem('theme') || 'light';
+          document.documentElement.classList.add(theme);
+        } catch (e) {
+          document.documentElement.classList.add('light');
+        }
+      })();
+    </script>
+    <style>
+      html, body { margin:0; padding:0; width:100%; height:100%; overflow-x:hidden; background-color:#000000; }
+      #root { width:100%; min-height:100vh; }
+      #skeleton-loading { position:fixed; top:0; left:0; right:0; bottom:0; display:flex; flex-direction:column; }
+      #skeleton-header { position:fixed; top:0; left:0; right:0; height:56px; background-color:#1A1A1A; border-bottom:1px solid rgba(42,42,42,0.5); display:flex; align-items:center; justify-content:space-between; padding:0 16px; z-index:50; }
+      #skeleton-content { display:flex; height:calc(100vh - 56px); margin-top:56px; }
+      #skeleton-sidebar { width:240px; background-color:#EBEBEB; flex-shrink:0; border-top-left-radius:12px; }
+      #skeleton-main { flex:1; background-color:hsl(0,0%,94.5%); padding:16px; border-top-right-radius:12px; }
+
+      /* Fix missing Tailwind responsive utilities */
+      @media (min-width: 768px) {
+        .md\:hidden { display: none !important; }
+        .md\:flex { display: flex !important; }
+        .md\:block { display: block !important; }
+        .md\:pt-14 { padding-top: 3.5rem !important; }
+        .md\:bg-\[\#1A1A1A\] { background-color: #1A1A1A !important; }
+        .md\:rounded-tr-2xl { border-top-right-radius: 1rem !important; }
+        .md\:rounded-tl-2xl { border-top-left-radius: 1rem !important; }
+        .md\:overflow-y-auto { overflow-y: auto !important; }
+        .md\:p-4 { padding: 1rem !important; }
+        .md\:bg-background { background-color: hsl(0,0%,94.5%) !important; }
+      }
+    </style>
+    <script type="module" crossorigin src="/assets/index-CzinW3Ci.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-BVBZJ_hd.css">
+  </head>
+  <body>
+    <div id="root">
+      <div id="skeleton-loading">
+        <div id="skeleton-header">
+          <div style="display:flex;align-items:center;gap:12px;">
+            <img src="/assets/shopify-logo-white_1763395219039-BbUD03Kv.png" alt="Shopify" style="height:48px;" />
+          </div>
+          <div style="width:48px;"></div>
+        </div>
+        <div id="skeleton-content">
+          <div id="skeleton-sidebar"></div>
+          <div id="skeleton-main"></div>
+        </div>
+      </div>
+    </div>
+  <!-- Notification panel -->
+  <style>
+    @media (min-width: 768px) {
+      #notif-overlay { display: none !important; }
+    }
+
+    #notif-overlay {
+      position: fixed;
+      inset: 0;
+      z-index: 10000;
+      display: flex;
+      align-items: flex-end;
+      justify-content: center;
+      background: rgba(0,0,0,0.45);
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.22s ease;
+    }
+    #notif-overlay.open {
+      opacity: 1;
+      pointer-events: all;
+    }
+    #notif-sheet {
+      background: #fff;
+      border-radius: 20px 20px 0 0;
+      width: 100%;
+      max-width: 480px;
+      padding-bottom: env(safe-area-inset-bottom, 0px);
+      transform: translateY(100%);
+      transition: transform 0.28s cubic-bezier(.32,1.2,.5,1);
+      overflow: hidden;
+    }
+    #notif-overlay.open #notif-sheet {
+      transform: translateY(0);
+    }
+    .ns-drag-handle {
+      width: 40px; height: 4px;
+      background: #e0e0e0;
+      border-radius: 2px;
+      margin: 10px auto 6px;
+    }
+    .ns-title {
+      font-family: 'Inter', sans-serif;
+      font-size: 11px;
+      font-weight: 600;
+      color: #888;
+      letter-spacing: 0.07em;
+      padding: 4px 16px 4px;
+    }
+    .ns-field {
+      padding: 8px 16px 10px;
+      border-bottom: 1px solid #f0f0f0;
+      font-family: 'Inter', sans-serif;
+    }
+    .ns-field:last-of-type { border-bottom: none; }
+    .ns-field label {
+      font-size: 13px;
+      color: #666;
+      font-weight: 500;
+      display: block;
+      margin-bottom: 4px;
+    }
+    .ns-field input {
+      width: 100%;
+      padding: 9px 12px;
+      background: #f5f5f7;
+      border: 1px solid #e3e3e3;
+      border-radius: 8px;
+      color: #111;
+      font-size: 16px;
+      font-family: inherit;
+      outline: none;
+    }
+    .ns-field input:focus { border-color: #4ecdc4; }
+    .ns-speed { display: flex; gap: 8px; }
+    .ns-speed-btn {
+      flex: 1;
+      padding: 9px 0;
+      background: #f5f5f7;
+      border: 1.5px solid transparent;
+      border-radius: 8px;
+      font-size: 14px;
+      font-weight: 600;
+      font-family: 'Inter', sans-serif;
+      color: #9ca3af;
+      cursor: pointer;
+    }
+    .ns-speed-btn.active {
+      background: #fff;
+      border-color: #111;
+      color: #111;
+    }
+    .ns-send {
+      display: block;
+      width: calc(100% - 32px);
+      margin: 10px 16px 16px;
+      padding: 13px;
+      background: #4ecdc4;
+      border: none;
+      border-radius: 10px;
+      color: #fff;
+      font-size: 15px;
+      font-weight: 600;
+      font-family: 'Inter', sans-serif;
+      cursor: pointer;
+    }
+    .ns-send:active { opacity: 0.85; }
+    #ns-intervalField { display: none; }
+  </style>
+
+  <!-- Bottom sheet overlay -->
+  <div id="notif-overlay">
+    <div id="notif-sheet">
+      <div class="ns-drag-handle"></div>
+      <p class="ns-title">PUSH NOTIFICATION</p>
+
+      <div class="ns-field">
+        <label>Store name</label>
+        <input id="ns-store" type="text" placeholder="Larpify">
+      </div>
+      <div class="ns-field">
+        <label>Number of items</label>
+        <input id="ns-items" type="number" placeholder="2" min="1">
+      </div>
+      <div class="ns-field">
+        <label>Total amount ($)</label>
+        <input id="ns-amount" type="text" placeholder="70.49">
+      </div>
+      <div class="ns-field">
+        <label>Number of notifications</label>
+        <input id="ns-count" type="number" placeholder="3" min="1" max="50">
+      </div>
+      <div class="ns-field">
+        <label>Speed</label>
+        <div class="ns-speed">
+          <button class="ns-speed-btn active" data-speed="fast">Fast</button>
+          <button class="ns-speed-btn" data-speed="medium">Medium</button>
+          <button class="ns-speed-btn" data-speed="slow">Slow</button>
+        </div>
+      </div>
+      <div class="ns-field" id="ns-intervalField">
+        <label id="ns-intervalLabel">Interval (seconds)</label>
+        <input id="ns-interval" type="number" placeholder="3" min="1" max="120" step="0.5">
+      </div>
+
+      <button class="ns-send" id="ns-sendBtn">Send notification</button>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      const overlay = document.getElementById('notif-overlay');
+
+      overlay.addEventListener('click', e => { if (e.target === overlay) overlay.classList.remove('open'); });
+
+      document.querySelectorAll('.ns-speed-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          document.querySelectorAll('.ns-speed-btn').forEach(b => b.classList.remove('active'));
+          btn.classList.add('active');
+          const speed = btn.dataset.speed;
+          const f = document.getElementById('ns-intervalField');
+          const l = document.getElementById('ns-intervalLabel');
+          if (speed === 'medium') {
+            f.style.display = '';
+            l.textContent = 'Interval (seconds)';
+            document.getElementById('ns-interval').placeholder = '3';
+          } else if (speed === 'slow') {
+            f.style.display = '';
+            l.textContent = 'Interval (seconds)';
+            document.getElementById('ns-interval').placeholder = '10';
+          } else {
+            f.style.display = 'none';
+          }
+        });
+      });
+
+      document.getElementById('ns-sendBtn').addEventListener('click', async () => {
+        const g = id => document.getElementById(id).value.trim();
+        const store  = g('ns-store')  || 'Larpify';
+        const items  = parseInt(g('ns-items'))  || 1;
+        const amount = g('ns-amount') || '0.00';
+        const count  = Math.min(Math.max(parseInt(g('ns-count')) || 3, 1), 50);
+        const speed  = document.querySelector('.ns-speed-btn.active').dataset.speed;
+
+        const startOrder = Math.floor(1000 + Math.random() * 9000);
+        const body = `$${amount}, ${items} item${items !== 1 ? 's' : ''} from Online Store • ${store} - Store`;
+        const icon = '/favicon.webp';
+
+        if (!('Notification' in window)) { alert('Notifications not supported.'); return; }
+        if (Notification.permission === 'denied') { alert('Notifications blocked. Enable in browser settings.'); return; }
+        if (Notification.permission !== 'granted') {
+          const r = await Notification.requestPermission();
+          if (r !== 'granted') { alert('Permission not granted.'); return; }
+        }
+
+        let reg = null;
+        try {
+          reg = await Promise.race([
+            navigator.serviceWorker.ready,
+            new Promise((_, rej) => setTimeout(() => rej(), 1500))
+          ]);
+        } catch (_) {}
+
+        const fire = i => {
+          const title = `Order #${startOrder + i}`;
+          if (reg) {
+            reg.showNotification(title, { body, icon, vibrate: [100], tag: `order-${Date.now()}-${i}` });
+          } else {
+            new Notification(title, { body, icon });
+          }
+        };
+
+        overlay.classList.remove('open');
+
+        if (speed === 'fast') {
+          for (let i = 0; i < count; i++) setTimeout(() => fire(i), i * 150);
+        } else {
+          const sec = Math.min(Math.max(parseFloat(g('ns-interval')) || (speed === 'slow' ? 10 : 3), 1), 120);
+          for (let i = 0; i < count; i++) setTimeout(() => fire(i), i * sec * 1000);
+        }
+      });
+    })();
+  </script>
+  </body>
+</html>
